@@ -1,7 +1,7 @@
-🔎 AI 트렌드 레이더 2026-11-29 — 관심 1건
+🔎 AI 트렌드 레이더 2026-11-30 — 관심 1건
 
-• [GitHub 신규] thebodytheory01-commits/final-round-ai-desktop
-  stars 211 · 하루 +124.0 stars · ④ 회의록·전사, 공통: 스킬·자동화
-  https://github.com/thebodytheory01-commits/final-round-ai-desktop
+• [GitHub 신규] oil-oil/oil-slide
+  stars 131 · 하루 +85.0 stars · ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/oil-oil/oil-slide
 
 조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
