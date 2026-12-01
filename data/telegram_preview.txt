@@ -1,33 +1,11 @@
-📅 AI 트렌드 주간 상위 (7일 기록 기준)
-분석 보고는 08:00 Drive 'AI Weekly'와 이메일로 갑니다.
+🔎 AI 트렌드 레이더 2026-12-01 — 관심 2건
 
-• [GitHub 신규] smixs/visual-story
-  stars 25 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
-  https://github.com/smixs/visual-story
+• [GitHub 릴리스] docling-project/docling v2.155.0
+  stars 71256 · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성
+  https://github.com/docling-project/docling/releases/tag/v2.155.0
 
-• [GitHub 신규] YuanMouJun/yuanmou-ppt-skill
-  stars 6 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
-  https://github.com/YuanMouJun/yuanmou-ppt-skill
+• [GitHub 신규] mocasus/unprompted
+  stars 473 · 공통: 토큰·비용 절감, 공통: 스킬·자동화
+  https://github.com/mocasus/unprompted
 
-• [GitHub 신규] suhan-dev/course-notes-skills
-  stars 3 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ④ 회의록·전사, 공통: 스킬·자동화
-  https://github.com/suhan-dev/course-notes-skills
-
-• [GitHub 신규] OrtegaMatias/presentaciones-html
-  stars 2 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
-  https://github.com/OrtegaMatias/presentaciones-html
-
-• [GitHub 신규] shachafnave/gantt
-  stars 2 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
-  https://github.com/shachafnave/gantt
-
-• [GitHub 신규] MarioUrenaGarcia/presentaciones-motion
-  stars 2 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
-  https://github.com/MarioUrenaGarcia/presentaciones-motion
-
-• [GitHub 신규] krishnanunnir/create-book
-  stars 1 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
-  https://github.com/krishnanunnir/create-book
-
-워치리스트 Stars 증가(7일): anthropics/skills +19738, microsoft/markitdown +7588, anthropics/claude-code +4834, EL4CTEO/fast-anything +4382, microsoft/playwright +3133
-조회 실패 누적: Reddit:ClaudeAI×7, Reddit:ClaudeCode×7, Reddit:Anthropic×7, Reddit:GeminiAI×7, Reddit:Bard×7, Reddit:notebooklm×7
+조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
