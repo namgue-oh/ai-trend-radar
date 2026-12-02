@@ -1,11 +1,15 @@
-🔎 AI 트렌드 레이더 2026-12-01 — 관심 2건
+🔎 AI 트렌드 레이더 2026-12-03 — 관심 3건
 
-• [GitHub 릴리스] docling-project/docling v2.155.0
-  stars 71256 · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성
-  https://github.com/docling-project/docling/releases/tag/v2.155.0
+• [GitHub 릴리스] microsoft/playwright v1.65.2
+  stars 101612 · -
+  https://github.com/microsoft/playwright/releases/tag/v1.65.2
 
-• [GitHub 신규] mocasus/unprompted
-  stars 473 · 공통: 토큰·비용 절감, 공통: 스킬·자동화
-  https://github.com/mocasus/unprompted
+• [GitHub 릴리스] opendatalab/MinerU mineru-4.3.0-released
+  stars 84649 · ① PDF·표 추출 → Raw data
+  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released
+
+• [GitHub 릴리스] docling-project/docling v2.156.0
+  stars 71330 · ① PDF·표 추출 → Raw data
+  https://github.com/docling-project/docling/releases/tag/v2.156.0
 
 조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
