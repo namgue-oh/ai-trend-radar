@@ -1,15 +1,7 @@
-🔎 AI 트렌드 레이더 2026-12-03 — 관심 3건
+🔎 AI 트렌드 레이더 2026-12-04 — 관심 1건
 
-• [GitHub 릴리스] microsoft/playwright v1.65.2
-  stars 101612 · -
-  https://github.com/microsoft/playwright/releases/tag/v1.65.2
-
-• [GitHub 릴리스] opendatalab/MinerU mineru-4.3.0-released
-  stars 84649 · ① PDF·표 추출 → Raw data
-  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released
-
-• [GitHub 릴리스] docling-project/docling v2.156.0
-  stars 71330 · ① PDF·표 추출 → Raw data
-  https://github.com/docling-project/docling/releases/tag/v2.156.0
+• [GitHub 릴리스] microsoft/markitdown v0.1.10
+  stars 199664 · ① PDF·표 추출 → Raw data
+  https://github.com/microsoft/markitdown/releases/tag/v0.1.10
 
 조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
