@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-04T06:26:48.896106+09:00",
- "window_start": "2026-12-03T00:26:48.896106+09:00",
+ "run_at": "2026-12-04T19:58:44.026825+09:00",
+ "window_start": "2026-12-03T13:58:44.026825+09:00",
  "status": [
   {
    "source": "HN:claude skill",
@@ -55,12 +55,12 @@
   {
    "source": "Reddit:Anthropic",
    "ok": false,
-   "note": "https://www.reddit.com: <HTTPError 403: 'Blocked'> https://old.reddit.com: <HTTPError 403: 'Blocked'> | rss <HTTPError 404: 'Not Found'>"
+   "note": "https://www.reddit.com: <HTTPError 403: 'Blocked'> https://old.reddit.com: <HTTPError 403: 'Blocked'> | rss <HTTPError 429: 'Too Many Requests'>"
   },
   {
    "source": "Reddit:GeminiAI",
    "ok": false,
-   "note": "https://www.reddit.com: <HTTPError 403: 'Blocked'> https://old.reddit.com: <HTTPError 403: 'Blocked'> | rss <HTTPError 429: 'Too Many Requests'>"
+   "note": "https://www.reddit.com: <HTTPError 403: 'Blocked'> https://old.reddit.com: <HTTPError 403: 'Blocked'> | rss <HTTPError 404: 'Not Found'>"
   },
   {
    "source": "Reddit:Bard",
@@ -173,9 +173,7 @@
    "note": ""
   }
  ],
- "alerted": [
-  "GitHub 릴리스:https://github.com/microsoft/markitdown/releases/tag/v0.1.10"
- ],
+ "alerted": [],
  "items": [
   {
    "id": "GitHub 신규:https://github.com/INK-Q/paper-seminar-deck",
@@ -184,7 +182,7 @@
    "url": "https://github.com/INK-Q/paper-seminar-deck",
    "created": "2026-11-30T07:14:52+00:00",
    "metric_name": "stars",
-   "metric": 5,
+   "metric": 6,
    "relevance": 5,
    "themes": [
     "pdf_data",
@@ -192,24 +190,7 @@
     "workflow"
    ],
    "platform": true,
-   "velocity": 1.0
-  },
-  {
-   "id": "GitHub 신규:https://github.com/tabuhaddaf-prog/lecture-summary",
-   "source": "GitHub 신규",
-   "title": "tabuhaddaf-prog/lecture-summary",
-   "url": "https://github.com/tabuhaddaf-prog/lecture-summary",
-   "created": "2026-11-26T17:25:58+00:00",
-   "metric_name": "stars",
-   "metric": 1,
-   "relevance": 5,
-   "themes": [
-    "pdf_data",
-    "deck_report",
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 0.0
+   "velocity": 2.0
   },
   {
    "id": "GitHub 신규:https://github.com/harjotsingh77/deckforge",
@@ -229,11 +210,11 @@
    "velocity": 0.0
   },
   {
-   "id": "GitHub 신규:https://github.com/Chrisan317/basic-office-skills",
+   "id": "GitHub 신규:https://github.com/kalzen/business-presentation-skill",
    "source": "GitHub 신규",
-   "title": "Chrisan317/basic-office-skills",
-   "url": "https://github.com/Chrisan317/basic-office-skills",
-   "created": "2026-11-26T02:35:04+00:00",
+   "title": "kalzen/business-presentation-skill",
+   "url": "https://github.com/kalzen/business-presentation-skill",
+   "created": "2026-12-04T06:09:51+00:00",
    "metric_name": "stars",
    "metric": 0,
    "relevance": 5,
@@ -242,15 +223,14 @@
     "deck_report",
     "workflow"
    ],
-   "platform": true,
-   "velocity": 0.0
+   "platform": true
   },
   {
-   "id": "GitHub 신규:https://github.com/jengmun91/lecture-study-notes-skill",
+   "id": "GitHub 신규:https://github.com/tuannhh/xuong-slide",
    "source": "GitHub 신규",
-   "title": "jengmun91/lecture-study-notes-skill",
-   "url": "https://github.com/jengmun91/lecture-study-notes-skill",
-   "created": "2026-11-26T07:02:05+00:00",
+   "title": "tuannhh/xuong-slide",
+   "url": "https://github.com/tuannhh/xuong-slide",
+   "created": "2026-12-01T05:33:02+00:00",
    "metric_name": "stars",
    "metric": 0,
    "relevance": 5,
@@ -259,8 +239,7 @@
     "deck_report",
     "workflow"
    ],
-   "platform": true,
-   "velocity": 0.0
+   "platform": true
   },
   {
    "id": "GitHub 신규:https://github.com/oil-oil/oil-slide",
@@ -269,62 +248,14 @@
    "url": "https://github.com/oil-oil/oil-slide",
    "created": "2026-11-27T17:43:54+00:00",
    "metric_name": "stars",
-   "metric": 200,
+   "metric": 206,
    "relevance": 4,
    "themes": [
     "deck_report",
     "workflow"
    ],
    "platform": true,
-   "velocity": 12.0
-  },
-  {
-   "id": "GitHub 신규:https://github.com/thebodytheory01-commits/final-round-ai-desktop",
-   "source": "GitHub 신규",
-   "title": "thebodytheory01-commits/final-round-ai-desktop",
-   "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
-   "created": "2026-11-26T21:37:37+00:00",
-   "metric_name": "stars",
-   "metric": 163,
-   "relevance": 4,
-   "themes": [
-    "minutes",
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 0.0
-  },
-  {
-   "id": "GitHub 신규:https://github.com/123zhaozheng/SlideForge",
-   "source": "GitHub 신규",
-   "title": "123zhaozheng/SlideForge",
-   "url": "https://github.com/123zhaozheng/SlideForge",
-   "created": "2026-11-26T06:59:24+00:00",
-   "metric_name": "stars",
-   "metric": 98,
-   "relevance": 4,
-   "themes": [
-    "deck_report",
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 2.0
-  },
-  {
-   "id": "GitHub 신규:https://github.com/riCk97306/handwriting-font-pdf",
-   "source": "GitHub 신규",
-   "title": "riCk97306/handwriting-font-pdf",
-   "url": "https://github.com/riCk97306/handwriting-font-pdf",
-   "created": "2026-11-26T15:08:09+00:00",
-   "metric_name": "stars",
-   "metric": 47,
-   "relevance": 4,
-   "themes": [
-    "pdf_data",
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 15.0
+   "velocity": 18.0
   },
   {
    "id": "GitHub 신규:https://github.com/agentthink/offline-datav-dashboard-skill",
@@ -334,22 +265,6 @@
    "created": "2026-11-27T06:40:20+00:00",
    "metric_name": "stars",
    "metric": 21,
-   "relevance": 4,
-   "themes": [
-    "pdf_data",
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 0.0
-  },
-  {
-   "id": "GitHub 신규:https://github.com/muchuanhung/make-demo-video",
-   "source": "GitHub 신규",
-   "title": "muchuanhung/make-demo-video",
-   "url": "https://github.com/muchuanhung/make-demo-video",
-   "created": "2026-11-26T09:38:02+00:00",
-   "metric_name": "stars",
-   "metric": 14,
    "relevance": 4,
    "themes": [
     "pdf_data",
@@ -391,6 +306,21 @@
    "velocity": 0.0
   },
   {
+   "id": "GitHub 신규:https://github.com/xudong-ma/paperproof-skill",
+   "source": "GitHub 신규",
+   "title": "xudong-ma/paperproof-skill",
+   "url": "https://github.com/xudong-ma/paperproof-skill",
+   "created": "2026-11-30T12:48:43+00:00",
+   "metric_name": "stars",
+   "metric": 1,
+   "relevance": 4,
+   "themes": [
+    "pdf_data",
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
    "id": "GitHub 신규:https://github.com/saiafgamal/compress-skill",
    "source": "GitHub 신규",
    "title": "saiafgamal/compress-skill",
@@ -407,42 +337,11 @@
    "velocity": 0.0
   },
   {
-   "id": "GitHub 신규:https://github.com/xudong-ma/paperproof-skill",
-   "source": "GitHub 신규",
-   "title": "xudong-ma/paperproof-skill",
-   "url": "https://github.com/xudong-ma/paperproof-skill",
-   "created": "2026-11-30T12:48:43+00:00",
-   "metric_name": "stars",
-   "metric": 1,
-   "relevance": 4,
-   "themes": [
-    "pdf_data",
-    "workflow"
-   ],
-   "platform": true
-  },
-  {
    "id": "GitHub 신규:https://github.com/matteosansh/barbariser",
    "source": "GitHub 신규",
    "title": "matteosansh/barbariser",
    "url": "https://github.com/matteosansh/barbariser",
    "created": "2026-11-29T12:56:30+00:00",
-   "metric_name": "stars",
-   "metric": 1,
-   "relevance": 4,
-   "themes": [
-    "pdf_data",
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 0.0
-  },
-  {
-   "id": "GitHub 신규:https://github.com/kingsleyezechukwu11-dot/country-run-skill",
-   "source": "GitHub 신규",
-   "title": "kingsleyezechukwu11-dot/country-run-skill",
-   "url": "https://github.com/kingsleyezechukwu11-dot/country-run-skill",
-   "created": "2026-11-26T18:05:28+00:00",
    "metric_name": "stars",
    "metric": 1,
    "relevance": 4,
@@ -470,22 +369,6 @@
    "velocity": 0.0
   },
   {
-   "id": "GitHub 신규:https://github.com/zhangtongtongtech/academic-paper-retriever",
-   "source": "GitHub 신규",
-   "title": "zhangtongtongtech/academic-paper-retriever",
-   "url": "https://github.com/zhangtongtongtech/academic-paper-retriever",
-   "created": "2026-11-26T02:45:18+00:00",
-   "metric_name": "stars",
-   "metric": 1,
-   "relevance": 4,
-   "themes": [
-    "pdf_data",
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 0.0
-  },
-  {
    "id": "GitHub 신규:https://github.com/dashersw/pagefree",
    "source": "GitHub 신규",
    "title": "dashersw/pagefree",
@@ -502,36 +385,49 @@
    "velocity": 0.0
   },
   {
-   "id": "GitHub 신규:https://github.com/2248220hub/classbook_v1",
+   "id": "GitHub 신규:https://github.com/sandevastated/system-card-report",
    "source": "GitHub 신규",
-   "title": "2248220hub/classbook_v1",
-   "url": "https://github.com/2248220hub/classbook_v1",
-   "created": "2026-11-26T16:34:48+00:00",
+   "title": "sandevastated/system-card-report",
+   "url": "https://github.com/sandevastated/system-card-report",
+   "created": "2026-12-04T01:23:32+00:00",
    "metric_name": "stars",
    "metric": 1,
    "relevance": 4,
    "themes": [
-    "deck_report",
+    "pdf_data",
     "workflow"
    ],
-   "platform": true,
-   "velocity": 0.0
+   "platform": true
   },
   {
-   "id": "GitHub 신규:https://github.com/popokole/powerpoint-ai-pptx-skill",
+   "id": "GitHub 신규:https://github.com/ricaguedes/atlas",
    "source": "GitHub 신규",
-   "title": "popokole/powerpoint-ai-pptx-skill",
-   "url": "https://github.com/popokole/powerpoint-ai-pptx-skill",
-   "created": "2026-11-26T23:05:12+00:00",
+   "title": "ricaguedes/atlas",
+   "url": "https://github.com/ricaguedes/atlas",
+   "created": "2026-11-30T17:51:50+00:00",
    "metric_name": "stars",
    "metric": 1,
    "relevance": 4,
    "themes": [
-    "deck_report",
+    "pdf_data",
     "workflow"
    ],
-   "platform": true,
-   "velocity": 0.0
+   "platform": true
+  },
+  {
+   "id": "GitHub 신규:https://github.com/Duh-Freire/mapa-fiacao-pc",
+   "source": "GitHub 신규",
+   "title": "Duh-Freire/mapa-fiacao-pc",
+   "url": "https://github.com/Duh-Freire/mapa-fiacao-pc",
+   "created": "2026-12-03T16:07:28+00:00",
+   "metric_name": "stars",
+   "metric": 1,
+   "relevance": 4,
+   "themes": [
+    "pdf_data",
+    "workflow"
+   ],
+   "platform": true
   },
   {
    "id": "GitHub 신규:https://github.com/blueknight0/lghh-claude-skills",
@@ -564,6 +460,52 @@
    ],
    "platform": true,
    "velocity": 0.0
+  },
+  {
+   "id": "GitHub 신규:https://github.com/TheWebChimp/matriz-pdf-skill",
+   "source": "GitHub 신규",
+   "title": "TheWebChimp/matriz-pdf-skill",
+   "url": "https://github.com/TheWebChimp/matriz-pdf-skill",
+   "created": "2026-11-27T17:59:16+00:00",
+   "metric_name": "stars",
+   "metric": 0,
+   "relevance": 4,
+   "themes": [
+    "pdf_data",
+    "workflow"
+   ],
+   "platform": true,
+   "velocity": 0.0
+  },
+  {
+   "id": "GitHub 신규:https://github.com/gnanurag-fg/claude-code-skills",
+   "source": "GitHub 신규",
+   "title": "gnanurag-fg/claude-code-skills",
+   "url": "https://github.com/gnanurag-fg/claude-code-skills",
+   "created": "2026-11-27T08:11:43+00:00",
+   "metric_name": "stars",
+   "metric": 0,
+   "relevance": 4,
+   "themes": [
+    "pdf_data",
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
+   "id": "GitHub 신규:https://github.com/hasanimer/pdf-md-skill",
+   "source": "GitHub 신규",
+   "title": "hasanimer/pdf-md-skill",
+   "url": "https://github.com/hasanimer/pdf-md-skill",
+   "created": "2026-11-27T18:32:10+00:00",
+   "metric_name": "stars",
+   "metric": 0,
+   "relevance": 4,
+   "themes": [
+    "pdf_data",
+    "workflow"
+   ],
+   "platform": true
   },
   {
    "id": "GitHub 신규:https://github.com/JuCamille/skills-excel-claude",
@@ -626,6 +568,21 @@
    ],
    "platform": true,
    "velocity": 0.0
+  },
+  {
+   "id": "GitHub 신규:https://github.com/aapekarev/excel-password-recovery",
+   "source": "GitHub 신규",
+   "title": "aapekarev/excel-password-recovery",
+   "url": "https://github.com/aapekarev/excel-password-recovery",
+   "created": "2026-12-04T06:32:20+00:00",
+   "metric_name": "stars",
+   "metric": 0,
+   "relevance": 4,
+   "themes": [
+    "pdf_data",
+    "workflow"
+   ],
+   "platform": true
   },
   {
    "id": "GitHub 신규:https://github.com/nilowave-studio/tracker-builder-skill",
@@ -902,14 +859,14 @@
    "url": "https://github.com/mocasus/unprompted",
    "created": "2026-11-29T15:09:21+00:00",
    "metric_name": "stars",
-   "metric": 580,
+   "metric": 628,
    "relevance": 3,
    "themes": [
     "token_cost",
     "workflow"
    ],
    "platform": true,
-   "velocity": 58.0
+   "velocity": 106.0
   },
   {
    "id": "GitHub 릴리스:https://github.com/microsoft/markitdown/releases/tag/v0.1.10",
@@ -918,7 +875,7 @@
    "url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.10",
    "created": "2026-12-03T05:00:58+00:00",
    "metric_name": "stars",
-   "metric": 199664,
+   "metric": 199738,
    "relevance": 2,
    "themes": [
     "pdf_data"
@@ -934,7 +891,7 @@
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
    "created": "2026-12-03T20:16:11+00:00",
    "metric_name": "stars",
-   "metric": 158003,
+   "metric": 158064,
    "relevance": 2,
    "themes": [],
    "platform": true,
@@ -942,29 +899,13 @@
    "noisy": true
   },
   {
-   "id": "GitHub 릴리스:https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-   "source": "GitHub 릴리스",
-   "title": "anthropics/claude-code v2.1.335",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-   "created": "2026-12-03T00:17:36+00:00",
-   "metric_name": "stars",
-   "metric": 158003,
-   "relevance": 2,
-   "themes": [
-    "workflow"
-   ],
-   "platform": true,
-   "watch": true,
-   "noisy": true
-  },
-  {
-   "id": "GitHub 트렌딩:https://github.com/kajisho5/ffmpeg-skill",
+   "id": "GitHub 트렌딩:https://github.com/google-labs-code/stitch-skills",
    "source": "GitHub 트렌딩",
-   "title": "kajisho5/ffmpeg-skill",
-   "url": "https://github.com/kajisho5/ffmpeg-skill",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "title": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 이번 주",
-   "metric": 2675,
+   "metric": 2852,
    "relevance": 2,
    "themes": [
     "workflow"
@@ -973,13 +914,13 @@
    "period": "weekly"
   },
   {
-   "id": "GitHub 트렌딩:https://github.com/google-labs-code/stitch-skills",
+   "id": "GitHub 트렌딩:https://github.com/kajisho5/ffmpeg-skill",
    "source": "GitHub 트렌딩",
-   "title": "google-labs-code/stitch-skills",
-   "url": "https://github.com/google-labs-code/stitch-skills",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "title": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 이번 주",
-   "metric": 2668,
+   "metric": 2577,
    "relevance": 2,
    "themes": [
     "workflow"
@@ -992,9 +933,9 @@
    "source": "GitHub 트렌딩",
    "title": "elementalsouls/Claude-BugHunter",
    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 오늘",
-   "metric": 1418,
+   "metric": 1422,
    "relevance": 2,
    "themes": [
     "workflow"
@@ -1007,9 +948,9 @@
    "source": "GitHub 트렌딩",
    "title": "tradermonty/claude-trading-skills",
    "url": "https://github.com/tradermonty/claude-trading-skills",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 이번 주",
-   "metric": 1076,
+   "metric": 1089,
    "relevance": 2,
    "themes": [
     "workflow"
@@ -1024,58 +965,27 @@
    "url": "https://github.com/JamesDimachkie/make-the-film",
    "created": "2026-11-29T06:56:33+00:00",
    "metric_name": "stars",
-   "metric": 387,
+   "metric": 437,
    "relevance": 2,
    "themes": [
     "workflow"
    ],
    "platform": true,
-   "velocity": 79.0
+   "velocity": 129.0
   },
   {
-   "id": "GitHub 신규:https://github.com/sergiobanhos/generate-icons",
+   "id": "GitHub 신규:https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
    "source": "GitHub 신규",
-   "title": "sergiobanhos/generate-icons",
-   "url": "https://github.com/sergiobanhos/generate-icons",
-   "created": "2026-11-26T12:22:26+00:00",
+   "title": "AvalancheTurkey/Claude-BugHunter-Lite",
+   "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
+   "created": "2026-12-04T00:15:49+00:00",
    "metric_name": "stars",
-   "metric": 249,
+   "metric": 210,
    "relevance": 2,
    "themes": [
     "workflow"
    ],
-   "platform": true,
-   "velocity": 9.0
-  },
-  {
-   "id": "GitHub 신규:https://github.com/f/family-migration-story",
-   "source": "GitHub 신규",
-   "title": "f/family-migration-story",
-   "url": "https://github.com/f/family-migration-story",
-   "created": "2026-11-26T14:00:19+00:00",
-   "metric_name": "stars",
-   "metric": 236,
-   "relevance": 2,
-   "themes": [
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 11.0
-  },
-  {
-   "id": "GitHub 신규:https://github.com/EnesKeremAYDIN/SeniorMode",
-   "source": "GitHub 신규",
-   "title": "EnesKeremAYDIN/SeniorMode",
-   "url": "https://github.com/EnesKeremAYDIN/SeniorMode",
-   "created": "2026-11-26T23:39:40+00:00",
-   "metric_name": "stars",
-   "metric": 219,
-   "relevance": 2,
-   "themes": [
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 5.0
+   "platform": true
   },
   {
    "id": "GitHub 신규:https://github.com/MitchStares/drawio-design",
@@ -1084,7 +994,7 @@
    "url": "https://github.com/MitchStares/drawio-design",
    "created": "2026-11-29T22:58:50+00:00",
    "metric_name": "stars",
-   "metric": 168,
+   "metric": 185,
    "relevance": 2,
    "themes": [
     "workflow"
@@ -1098,27 +1008,13 @@
    "url": "https://github.com/Mingo07-dev/Clean_your_phone",
    "created": "2026-11-29T22:06:05+00:00",
    "metric_name": "stars",
-   "metric": 146,
+   "metric": 151,
    "relevance": 2,
    "themes": [
     "workflow"
    ],
    "platform": true,
-   "velocity": 15.0
-  },
-  {
-   "id": "GitHub 신규:https://github.com/pritamux/ui-perspective-shots",
-   "source": "GitHub 신규",
-   "title": "pritamux/ui-perspective-shots",
-   "url": "https://github.com/pritamux/ui-perspective-shots",
-   "created": "2026-11-26T13:07:31+00:00",
-   "metric_name": "stars",
-   "metric": 123,
-   "relevance": 2,
-   "themes": [
-    "workflow"
-   ],
-   "platform": true
+   "velocity": 20.0
   },
   {
    "id": "GitHub 신규:https://github.com/AlexjComeau/marmalade",
@@ -1127,7 +1023,7 @@
    "url": "https://github.com/AlexjComeau/marmalade",
    "created": "2026-11-29T16:43:45+00:00",
    "metric_name": "stars",
-   "metric": 85,
+   "metric": 87,
    "relevance": 2,
    "themes": [
     "workflow"
@@ -1141,7 +1037,7 @@
    "url": "https://github.com/OrrrGE/cos-topconf-skill",
    "created": "2026-12-01T11:59:47+00:00",
    "metric_name": "stars",
-   "metric": 66,
+   "metric": 85,
    "relevance": 2,
    "themes": [
     "workflow"
@@ -1149,19 +1045,46 @@
    "platform": true
   },
   {
-   "id": "GitHub 신규:https://github.com/kevin-2023-code/job-agent",
+   "id": "GitHub 신규:https://github.com/minorun365/minorun-blog-skill",
    "source": "GitHub 신규",
-   "title": "kevin-2023-code/job-agent",
-   "url": "https://github.com/kevin-2023-code/job-agent",
-   "created": "2026-11-26T17:52:02+00:00",
+   "title": "minorun365/minorun-blog-skill",
+   "url": "https://github.com/minorun365/minorun-blog-skill",
+   "created": "2026-11-29T15:33:26+00:00",
    "metric_name": "stars",
-   "metric": 64,
+   "metric": 59,
    "relevance": 2,
    "themes": [
     "workflow"
    ],
-   "platform": true,
-   "velocity": 16.0
+   "platform": true
+  },
+  {
+   "id": "GitHub 신규:https://github.com/francosae/maneki-vfx",
+   "source": "GitHub 신규",
+   "title": "francosae/maneki-vfx",
+   "url": "https://github.com/francosae/maneki-vfx",
+   "created": "2026-11-29T08:26:22+00:00",
+   "metric_name": "stars",
+   "metric": 56,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
+   "id": "GitHub 신규:https://github.com/op7418/guizang-audio-drama-skill",
+   "source": "GitHub 신규",
+   "title": "op7418/guizang-audio-drama-skill",
+   "url": "https://github.com/op7418/guizang-audio-drama-skill",
+   "created": "2026-11-30T08:50:11+00:00",
+   "metric_name": "stars",
+   "metric": 54,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
   },
   {
    "id": "GitHub 신규:https://github.com/BoxiBoxi/seo-turbo",
@@ -1170,13 +1093,41 @@
    "url": "https://github.com/BoxiBoxi/seo-turbo",
    "created": "2026-12-01T03:14:54+00:00",
    "metric_name": "stars",
-   "metric": 47,
+   "metric": 52,
    "relevance": 2,
    "themes": [
     "workflow"
    ],
    "platform": true,
-   "velocity": 17.0
+   "velocity": 22.0
+  },
+  {
+   "id": "GitHub 신규:https://github.com/LunarXuan/paper-deconstruction",
+   "source": "GitHub 신규",
+   "title": "LunarXuan/paper-deconstruction",
+   "url": "https://github.com/LunarXuan/paper-deconstruction",
+   "created": "2026-11-27T05:24:32+00:00",
+   "metric_name": "stars",
+   "metric": 49,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
+   "id": "GitHub 신규:https://github.com/yuwen-cool/actions-speedup",
+   "source": "GitHub 신규",
+   "title": "yuwen-cool/actions-speedup",
+   "url": "https://github.com/yuwen-cool/actions-speedup",
+   "created": "2026-11-27T09:37:36+00:00",
+   "metric_name": "stars",
+   "metric": 47,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
   },
   {
    "id": "GitHub 신규:https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide",
@@ -1185,29 +1136,13 @@
    "url": "https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide",
    "created": "2026-12-01T07:52:33+00:00",
    "metric_name": "stars",
-   "metric": 36,
+   "metric": 44,
    "relevance": 2,
    "themes": [
     "workflow"
    ],
    "platform": true,
-   "velocity": 12.0
-  },
-  {
-   "id": "HN:https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
-   "source": "HN",
-   "title": "A counterexample to the invariant subspace problem [pdf]",
-   "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
-   "created": "2026-12-02T19:42:49+00:00",
-   "metric_name": "points",
-   "metric": 31,
-   "relevance": 2,
-   "themes": [
-    "pdf_data"
-   ],
-   "platform": false,
-   "discussion": "https://news.ycombinator.com/item?id=50734752",
-   "comments": 6
+   "velocity": 20.0
   },
   {
    "id": "GitHub 신규:https://github.com/pierridotite/reponebula",
@@ -1240,28 +1175,55 @@
    "velocity": 1.3
   },
   {
-   "id": "GitHub 신규:https://github.com/jyjyxt/awesome-agent-extensions",
-   "source": "GitHub 신규",
-   "title": "jyjyxt/awesome-agent-extensions",
-   "url": "https://github.com/jyjyxt/awesome-agent-extensions",
-   "created": "2026-11-26T02:41:42+00:00",
-   "metric_name": "stars",
-   "metric": 20,
-   "relevance": 2,
-   "themes": [
-    "workflow"
-   ],
-   "platform": true,
-   "velocity": 0.0
-  },
-  {
    "id": "GitHub 신규:https://github.com/Dankosik/cargo-modernize",
    "source": "GitHub 신규",
    "title": "Dankosik/cargo-modernize",
    "url": "https://github.com/Dankosik/cargo-modernize",
    "created": "2026-11-27T00:31:53+00:00",
    "metric_name": "stars",
-   "metric": 20,
+   "metric": 21,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
+   "id": "GitHub 신규:https://github.com/Priyanshu-byte-coder/contributor-magnet",
+   "source": "GitHub 신규",
+   "title": "Priyanshu-byte-coder/contributor-magnet",
+   "url": "https://github.com/Priyanshu-byte-coder/contributor-magnet",
+   "created": "2026-12-03T18:49:10+00:00",
+   "metric_name": "stars",
+   "metric": 18,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
+   "id": "GitHub 신규:https://github.com/VynoxGames/claude-roblox-blender-skill-uiverse",
+   "source": "GitHub 신규",
+   "title": "VynoxGames/claude-roblox-blender-skill-uiverse",
+   "url": "https://github.com/VynoxGames/claude-roblox-blender-skill-uiverse",
+   "created": "2026-12-03T04:24:53+00:00",
+   "metric_name": "stars",
+   "metric": 16,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
+   "id": "GitHub 신규:https://github.com/7etsuo/banger",
+   "source": "GitHub 신규",
+   "title": "7etsuo/banger",
+   "url": "https://github.com/7etsuo/banger",
+   "created": "2026-12-02T01:33:25+00:00",
+   "metric_name": "stars",
+   "metric": 16,
    "relevance": 2,
    "themes": [
     "workflow"
@@ -1284,13 +1246,13 @@
    "velocity": 0.3
   },
   {
-   "id": "GitHub 신규:https://github.com/7etsuo/banger",
+   "id": "GitHub 신규:https://github.com/beginwithu/agent-skills",
    "source": "GitHub 신규",
-   "title": "7etsuo/banger",
-   "url": "https://github.com/7etsuo/banger",
-   "created": "2026-12-02T01:33:25+00:00",
+   "title": "beginwithu/agent-skills",
+   "url": "https://github.com/beginwithu/agent-skills",
+   "created": "2026-12-01T10:35:20+00:00",
    "metric_name": "stars",
-   "metric": 13,
+   "metric": 11,
    "relevance": 2,
    "themes": [
     "workflow"
@@ -1298,36 +1260,33 @@
    "platform": true
   },
   {
-   "id": "HN:https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf",
-   "source": "HN",
-   "title": "A counterexample to the invariant subspace problem on \\ell^2 [pdf]",
-   "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf",
-   "created": "2026-12-02T19:47:14+00:00",
-   "metric_name": "points",
-   "metric": 7,
+   "id": "GitHub 신규:https://github.com/riffkit/riffsheet",
+   "source": "GitHub 신규",
+   "title": "riffkit/riffsheet",
+   "url": "https://github.com/riffkit/riffsheet",
+   "created": "2026-11-27T18:30:54+00:00",
+   "metric_name": "stars",
+   "metric": 10,
    "relevance": 2,
    "themes": [
-    "pdf_data"
+    "workflow"
    ],
-   "platform": false,
-   "discussion": "https://news.ycombinator.com/item?id=50734823",
-   "comments": 0
+   "platform": true,
+   "velocity": 0.2
   },
   {
-   "id": "HN:https://codefloe.com/yeikoff/pipiti",
-   "source": "HN",
-   "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
-   "url": "https://codefloe.com/yeikoff/pipiti",
-   "created": "2026-12-02T18:42:39+00:00",
-   "metric_name": "points",
-   "metric": 6,
+   "id": "GitHub 신규:https://github.com/getrunbase/gtm-skills",
+   "source": "GitHub 신규",
+   "title": "getrunbase/gtm-skills",
+   "url": "https://github.com/getrunbase/gtm-skills",
+   "created": "2026-11-29T22:22:55+00:00",
+   "metric_name": "stars",
+   "metric": 9,
    "relevance": 2,
    "themes": [
-    "deck_report"
+    "workflow"
    ],
-   "platform": false,
-   "discussion": "https://news.ycombinator.com/item?id=50733633",
-   "comments": 2
+   "platform": true
   },
   {
    "id": "GitHub 신규:https://github.com/generalmachines/tote-plugin",
@@ -1407,20 +1366,6 @@
    "velocity": 0.0
   },
   {
-   "id": "GitHub 신규:https://github.com/23Step/23step-plugins",
-   "source": "GitHub 신규",
-   "title": "23Step/23step-plugins",
-   "url": "https://github.com/23Step/23step-plugins",
-   "created": "2026-11-26T22:07:00+00:00",
-   "metric_name": "stars",
-   "metric": 1,
-   "relevance": 2,
-   "themes": [
-    "workflow"
-   ],
-   "platform": true
-  },
-  {
    "id": "GitHub 신규:https://github.com/zernio-dev/gemini-cli-extension",
    "source": "GitHub 신규",
    "title": "zernio-dev/gemini-cli-extension",
@@ -1465,6 +1410,20 @@
    "velocity": 0.0
   },
   {
+   "id": "GitHub 신규:https://github.com/meridian4pm/meridian-gemini-extension",
+   "source": "GitHub 신규",
+   "title": "meridian4pm/meridian-gemini-extension",
+   "url": "https://github.com/meridian4pm/meridian-gemini-extension",
+   "created": "2026-12-04T07:19:47+00:00",
+   "metric_name": "stars",
+   "metric": 0,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
    "id": "GitHub 신규:https://github.com/sandbaseai/sandbase-gemini-cli",
    "source": "GitHub 신규",
    "title": "sandbaseai/sandbase-gemini-cli",
@@ -1494,11 +1453,54 @@
    "velocity": 0.0
   },
   {
-   "id": "Google Workspace Updates:http://workspaceupdates.googleblog.com/feeds/4077400979613296223/comments/default",
-   "source": "Google Workspace Updates",
-   "title": "Create and import scatter charts with straight and smooth lines in Google Sheets",
-   "url": "http://workspaceupdates.googleblog.com/feeds/4077400979613296223/comments/default",
-   "created": "2026-12-02T13:48:09.686000-08:00",
+   "id": "GitHub 신규:https://github.com/dingsboms/band-traveler-gemini-extension",
+   "source": "GitHub 신규",
+   "title": "dingsboms/band-traveler-gemini-extension",
+   "url": "https://github.com/dingsboms/band-traveler-gemini-extension",
+   "created": "2026-12-02T22:00:30+00:00",
+   "metric_name": "stars",
+   "metric": 0,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
+   "id": "GitHub 신규:https://github.com/clira-dev/ezstat-gemini-extension",
+   "source": "GitHub 신규",
+   "title": "clira-dev/ezstat-gemini-extension",
+   "url": "https://github.com/clira-dev/ezstat-gemini-extension",
+   "created": "2026-11-30T23:18:03+00:00",
+   "metric_name": "stars",
+   "metric": 0,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true,
+   "velocity": 0.0
+  },
+  {
+   "id": "GeekNews:https://news.hada.io/topic?id=38359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Show GN: Let it snow – Claude Code에 눈을 내리게 하는 크리스마스 테마",
+   "url": "https://news.hada.io/topic?id=38359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "created": "2026-12-04T16:09:15+09:00",
+   "metric_name": "rss",
+   "metric": 0,
+   "relevance": 2,
+   "themes": [
+    "workflow"
+   ],
+   "platform": true
+  },
+  {
+   "id": "GeekNews:https://news.hada.io/topic?id=38333&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "모든 소프트웨어는 형편없다 (2007)",
+   "url": "https://news.hada.io/topic?id=38333&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "created": "2026-12-04T08:38:28+09:00",
    "metric_name": "rss",
    "metric": 0,
    "relevance": 2,
@@ -1508,11 +1510,11 @@
    "platform": false
   },
   {
-   "id": "Google Workspace Updates:http://workspaceupdates.googleblog.com/feeds/3779859747878895192/comments/default",
+   "id": "Google Workspace Updates:http://workspaceupdates.googleblog.com/feeds/8295498162255717236/comments/default",
    "source": "Google Workspace Updates",
-   "title": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet",
-   "url": "http://workspaceupdates.googleblog.com/feeds/3779859747878895192/comments/default",
-   "created": "2026-12-02T11:17:51.527000-08:00",
+   "title": "Catch up on missed meetings with video recaps in Google Meet",
+   "url": "http://workspaceupdates.googleblog.com/feeds/8295498162255717236/comments/default",
+   "created": "2026-12-03T09:54:29.185000-08:00",
    "metric_name": "rss",
    "metric": 0,
    "relevance": 2,
@@ -1526,9 +1528,9 @@
    "source": "GitHub 트렌딩",
    "title": "mvanhorn/last30days-skill",
    "url": "https://github.com/mvanhorn/last30days-skill",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 이번 주",
-   "metric": 4684,
+   "metric": 4623,
    "relevance": 1,
    "themes": [
     "workflow"
@@ -1541,9 +1543,9 @@
    "source": "GitHub 트렌딩",
    "title": "obsidianmd/obsidian-skills",
    "url": "https://github.com/obsidianmd/obsidian-skills",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 이번 주",
-   "metric": 2082,
+   "metric": 2175,
    "relevance": 1,
    "themes": [
     "workflow"
@@ -1556,9 +1558,9 @@
    "source": "GitHub 트렌딩",
    "title": "alibaba/open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 이번 주",
-   "metric": 1678,
+   "metric": 1511,
    "relevance": 1,
    "themes": [],
    "platform": true,
@@ -1569,9 +1571,9 @@
    "source": "GitHub 트렌딩",
    "title": "ChromeDevTools/chrome-devtools-mcp",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 이번 주",
-   "metric": 922,
+   "metric": 933,
    "relevance": 1,
    "themes": [
     "workflow"
@@ -1584,9 +1586,9 @@
    "source": "GitHub 트렌딩",
    "title": "obra/superpowers",
    "url": "https://github.com/obra/superpowers",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 오늘",
-   "metric": 906,
+   "metric": 904,
    "relevance": 1,
    "themes": [
     "workflow"
@@ -1595,27 +1597,13 @@
    "period": "daily"
   },
   {
-   "id": "HN:https://www.dwarkesh.com/p/no-internal-external-gap",
-   "source": "HN",
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "created": "2026-12-02T20:28:54+00:00",
-   "metric_name": "points",
-   "metric": 841,
-   "relevance": 1,
-   "themes": [],
-   "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50735572",
-   "comments": 547
-  },
-  {
    "id": "GitHub 트렌딩:https://github.com/cathrynlavery/diagram-design",
    "source": "GitHub 트렌딩",
    "title": "cathrynlavery/diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 오늘",
-   "metric": 761,
+   "metric": 759,
    "relevance": 1,
    "themes": [],
    "platform": true,
@@ -1626,9 +1614,9 @@
    "source": "GitHub 트렌딩",
    "title": "zhouxiaoka/autoclip",
    "url": "https://github.com/zhouxiaoka/autoclip",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 오늘",
-   "metric": 702,
+   "metric": 694,
    "relevance": 1,
    "themes": [
     "workflow"
@@ -1641,9 +1629,9 @@
    "source": "GitHub 트렌딩",
    "title": "mjmirza/app-store-compliance",
    "url": "https://github.com/mjmirza/app-store-compliance",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 오늘",
-   "metric": 399,
+   "metric": 402,
    "relevance": 1,
    "themes": [
     "workflow"
@@ -1656,9 +1644,9 @@
    "source": "GitHub 트렌딩",
    "title": "cursor/plugins",
    "url": "https://github.com/cursor/plugins",
-   "created": "2026-12-03T21:26:48.896106+00:00",
+   "created": "2026-12-04T10:58:44.026825+00:00",
    "metric_name": "stars 오늘",
-   "metric": 287,
+   "metric": 290,
    "relevance": 1,
    "themes": [
     "workflow"
@@ -1667,18 +1655,18 @@
    "period": "daily"
   },
   {
-   "id": "HN:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "source": "HN",
-   "title": "Gemini 4 Live and Gemini 4 Live Translate",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "created": "2026-12-02T17:13:01+00:00",
-   "metric_name": "points",
-   "metric": 131,
+   "id": "GitHub 신규:https://github.com/Rain-dust/paper-vinyl",
+   "source": "GitHub 신규",
+   "title": "Rain-dust/paper-vinyl",
+   "url": "https://github.com/Rain-dust/paper-vinyl",
+   "created": "2026-11-27T02:26:41+00:00",
+   "metric_name": "stars",
+   "metric": 124,
    "relevance": 1,
-   "themes": [],
-   "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50732125",
-   "comments": 23
+   "themes": [
+    "workflow"
+   ],
+   "platform": false
   },
   {
    "id": "GitHub 신규:https://github.com/Haruhi764/OmniSolidWorks-Skill",
@@ -1687,21 +1675,7 @@
    "url": "https://github.com/Haruhi764/OmniSolidWorks-Skill",
    "created": "2026-11-27T14:22:36+00:00",
    "metric_name": "stars",
-   "metric": 118,
-   "relevance": 1,
-   "themes": [
-    "workflow"
-   ],
-   "platform": false
-  },
-  {
-   "id": "GitHub 신규:https://github.com/Rain-dust/paper-vinyl",
-   "source": "GitHub 신규",
-   "title": "Rain-dust/paper-vinyl",
-   "url": "https://github.com/Rain-dust/paper-vinyl",
-   "created": "2026-11-27T02:26:41+00:00",
-   "metric_name": "stars",
-   "metric": 117,
+   "metric": 119,
    "relevance": 1,
    "themes": [
     "workflow"
@@ -1715,26 +1689,12 @@
    "url": "https://github.com/criptogus/juridico-open",
    "created": "2026-12-01T09:14:52+00:00",
    "metric_name": "stars",
-   "metric": 102,
+   "metric": 110,
    "relevance": 1,
    "themes": [
     "workflow"
    ],
    "platform": false
-  },
-  {
-   "id": "HN:https://twitter.com/AnthropicAI/status/2128328091781226844",
-   "source": "HN",
-   "title": "Joint statement from Anthropic et al. on transition to post-quantum cryptography",
-   "url": "https://twitter.com/AnthropicAI/status/2128328091781226844",
-   "created": "2026-12-03T04:17:48+00:00",
-   "metric_name": "points",
-   "metric": 7,
-   "relevance": 1,
-   "themes": [],
-   "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50740695",
-   "comments": 2
   },
   {
    "id": "HN:https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
@@ -1751,18 +1711,18 @@
    "comments": 3
   },
   {
-   "id": "HN:https://yesman.drake.dev/",
+   "id": "HN:https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
    "source": "HN",
-   "title": "Show HN: I automated saying yes to Claude Code",
-   "url": "https://yesman.drake.dev/",
-   "created": "2026-12-03T01:50:53+00:00",
+   "title": "Chinese AI experts reject Anthropic and OpenAI calls to 'pace' frontier research",
+   "url": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
+   "created": "2026-12-03T17:56:27+00:00",
    "metric_name": "points",
    "metric": 6,
    "relevance": 1,
    "themes": [],
    "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50739577",
-   "comments": 11
+   "discussion": "https://news.ycombinator.com/item?id=50749758",
+   "comments": 0
   },
   {
    "id": "HN:https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
@@ -1779,20 +1739,6 @@
    "comments": 3
   },
   {
-   "id": "HN:https://aistudio.google.com/docs/models/gemini-4-live",
-   "source": "HN",
-   "title": "Gemini 4 Live",
-   "url": "https://aistudio.google.com/docs/models/gemini-4-live",
-   "created": "2026-12-02T18:04:14+00:00",
-   "metric_name": "points",
-   "metric": 5,
-   "relevance": 1,
-   "themes": [],
-   "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50732911",
-   "comments": 0
-  },
-  {
    "id": "HN:https://www.theglobeandmail.com/investing/markets/markets-news/motley/9112631/dean-of-valuation-aswath-damodaran-says-anthropic-s-valuation-is-absurd-is-he-right/",
    "source": "HN",
    "title": "\"Dean of Valuation\" Aswath Damodaran Says Anthropic's Valuation Is Absurd",
@@ -1807,6 +1753,22 @@
    "comments": 0
   },
   {
+   "id": "HN:https://github.com/Elecash/skillunit",
+   "source": "HN",
+   "title": "Show HN: SkillUnit – build your agent skill from your tests",
+   "url": "https://github.com/Elecash/skillunit",
+   "created": "2026-12-03T15:05:35+00:00",
+   "metric_name": "points",
+   "metric": 4,
+   "relevance": 1,
+   "themes": [
+    "workflow"
+   ],
+   "platform": false,
+   "discussion": "https://news.ycombinator.com/item?id=50746821",
+   "comments": 1
+  },
+  {
    "id": "HN:https://news.ycombinator.com/item?id=50747126",
    "source": "HN",
    "title": "Ask HN: Claude Opus 5.5 keeps rejecting formalizing Epicurus' god, why?",
@@ -1818,65 +1780,49 @@
    "themes": [],
    "platform": true,
    "discussion": "https://news.ycombinator.com/item?id=50747126",
-   "comments": 0
+   "comments": 1
   },
   {
-   "id": "HN:https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
+   "id": "HN:https://vectorwire.ai/article/national-security-agency-reportedly-asks-openai-and-anthropic-to-pause-cryptogra-2bc64d",
    "source": "HN",
-   "title": "Chinese AI experts reject Anthropic and OpenAI calls to 'pace' frontier research",
-   "url": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
-   "created": "2026-12-03T17:56:27+00:00",
+   "title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography research",
+   "url": "https://vectorwire.ai/article/national-security-agency-reportedly-asks-openai-and-anthropic-to-pause-cryptogra-2bc64d",
+   "created": "2026-12-04T07:59:31+00:00",
    "metric_name": "points",
    "metric": 4,
    "relevance": 1,
    "themes": [],
    "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50749758",
-   "comments": 0
+   "discussion": "https://news.ycombinator.com/item?id=50757781",
+   "comments": 1
   },
   {
-   "id": "HN:https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism",
+   "id": "HN:https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
    "source": "HN",
-   "title": "A Letter to My Former Colleagues (At Anthropic)",
-   "url": "https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism",
-   "created": "2026-12-02T16:15:42+00:00",
+   "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns",
+   "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+   "created": "2026-12-03T21:11:36+00:00",
    "metric_name": "points",
    "metric": 4,
    "relevance": 1,
    "themes": [],
    "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50731132",
-   "comments": 1
+   "discussion": "https://news.ycombinator.com/item?id=50752535",
+   "comments": 0
   },
   {
-   "id": "HN:https://github.com/smallwat3r/claude-airlock",
+   "id": "HN:https://github.com/michaeldmueller/hue-claude",
    "source": "HN",
-   "title": "Show HN: Claude Airlock, or how to spy on a sandboxed Claude Code",
-   "url": "https://github.com/smallwat3r/claude-airlock",
-   "created": "2026-12-02T18:48:26+00:00",
+   "title": "Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input",
+   "url": "https://github.com/michaeldmueller/hue-claude",
+   "created": "2026-12-03T21:34:54+00:00",
    "metric_name": "points",
    "metric": 3,
    "relevance": 1,
    "themes": [],
    "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50733764",
+   "discussion": "https://news.ycombinator.com/item?id=50752786",
    "comments": 0
-  },
-  {
-   "id": "HN:https://github.com/Elecash/skillunit",
-   "source": "HN",
-   "title": "Show HN: SkillUnit – build your agent skill from your tests",
-   "url": "https://github.com/Elecash/skillunit",
-   "created": "2026-12-03T15:05:35+00:00",
-   "metric_name": "points",
-   "metric": 3,
-   "relevance": 1,
-   "themes": [
-    "workflow"
-   ],
-   "platform": false,
-   "discussion": "https://news.ycombinator.com/item?id=50746821",
-   "comments": 1
   },
   {
    "id": "HN:https://github.com/RawTrail/RawTrail",
@@ -1893,31 +1839,17 @@
    "comments": 0
   },
   {
-   "id": "HN:https://github.com/ObservedObserver/QED",
+   "id": "HN:https://www.youtube.com/watch?v=_Bk0_Dt6TPg",
    "source": "HN",
-   "title": "Show HN: QED – turn Claude Code into a math researcher with a formal toolchain",
-   "url": "https://github.com/ObservedObserver/QED",
-   "created": "2026-12-02T22:28:44+00:00",
+   "title": "Google just exposed OpenAI and Anthropic [video]",
+   "url": "https://www.youtube.com/watch?v=_Bk0_Dt6TPg",
+   "created": "2026-12-04T00:49:28+00:00",
    "metric_name": "points",
    "metric": 3,
    "relevance": 1,
    "themes": [],
    "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50737371",
-   "comments": 0
-  },
-  {
-   "id": "HN:https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
-   "source": "HN",
-   "title": "Show HN: My Claude searched Gaia's DR4 blind and matched its black-hole picks",
-   "url": "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
-   "created": "2026-12-02T20:54:24+00:00",
-   "metric_name": "points",
-   "metric": 3,
-   "relevance": 1,
-   "themes": [],
-   "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50736008",
+   "discussion": "https://news.ycombinator.com/item?id=50754800",
    "comments": 0
   },
   {
@@ -1951,20 +1883,18 @@
    "comments": 0
   },
   {
-   "id": "HN:https://kikkupico.github.io/diffusion-interface/",
+   "id": "HN:https://github.com/badedokun/readback",
    "source": "HN",
-   "title": "Show HN: Diffusion-interface – an agent skill for refining content iteratively",
-   "url": "https://kikkupico.github.io/diffusion-interface/",
-   "created": "2026-12-02T19:25:43+00:00",
+   "title": "Show HN: Readback – hear Claude Code and approve its prompts by voice",
+   "url": "https://github.com/badedokun/readback",
+   "created": "2026-12-04T00:45:44+00:00",
    "metric_name": "points",
    "metric": 2,
    "relevance": 1,
-   "themes": [
-    "workflow"
-   ],
-   "platform": false,
-   "discussion": "https://news.ycombinator.com/item?id=50734468",
-   "comments": 1
+   "themes": [],
+   "platform": true,
+   "discussion": "https://news.ycombinator.com/item?id=50754759",
+   "comments": 0
   },
   {
    "id": "HN:https://github.com/ncuria/nogt",
@@ -1981,73 +1911,31 @@
    "comments": 0
   },
   {
-   "id": "HN:https://pogon.build",
+   "id": "HN:https://github.com/JonnaMat/claude-skill-self-improve",
    "source": "HN",
-   "title": "Show HN: Pogon, a decision queue for Claude Code and Codex agents",
-   "url": "https://pogon.build",
-   "created": "2026-12-02T20:41:30+00:00",
+   "title": "Show HN: Self-improving Claude Code with turn-counter hook",
+   "url": "https://github.com/JonnaMat/claude-skill-self-improve",
+   "created": "2026-12-03T22:33:03+00:00",
    "metric_name": "points",
-   "metric": 2,
+   "metric": 1,
    "relevance": 1,
    "themes": [],
    "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50735812",
+   "discussion": "https://news.ycombinator.com/item?id=50753441",
    "comments": 0
   },
   {
-   "id": "HN:https://github.com/xomtra/most",
+   "id": "HN:https://github.com/gkasinath2020/dney-guard-chrome",
    "source": "HN",
-   "title": "Most: A methodology for shipping software when Claude writes most of the code",
-   "url": "https://github.com/xomtra/most",
-   "created": "2026-12-02T18:51:37+00:00",
+   "title": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
+   "url": "https://github.com/gkasinath2020/dney-guard-chrome",
+   "created": "2026-12-03T22:28:16+00:00",
    "metric_name": "points",
-   "metric": 2,
+   "metric": 1,
    "relevance": 1,
    "themes": [],
    "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50733839",
-   "comments": 0
-  },
-  {
-   "id": "HN:https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-   "source": "HN",
-   "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns",
-   "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-   "created": "2026-12-03T21:11:36+00:00",
-   "metric_name": "points",
-   "metric": 2,
-   "relevance": 1,
-   "themes": [],
-   "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50752535",
-   "comments": 0
-  },
-  {
-   "id": "HN:https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
-   "source": "HN",
-   "title": "AWS will let you run Claude on-prem",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
-   "created": "2026-12-02T21:04:51+00:00",
-   "metric_name": "points",
-   "metric": 2,
-   "relevance": 1,
-   "themes": [],
-   "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50736156",
-   "comments": 0
-  },
-  {
-   "id": "HN:https://github.com/anthropics/formal-math/commit/6bb031d7ecd6f25331359cd20e5d4333f389da9b",
-   "source": "HN",
-   "title": "Anthropic discovers new quantum algorithms for lattice-based cryptography",
-   "url": "https://github.com/anthropics/formal-math/commit/6bb031d7ecd6f25331359cd20e5d4333f389da9b",
-   "created": "2026-12-02T20:40:09+00:00",
-   "metric_name": "points",
-   "metric": 2,
-   "relevance": 1,
-   "themes": [],
-   "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50735780",
+   "discussion": "https://news.ycombinator.com/item?id=50753393",
    "comments": 0
   },
   {
@@ -2121,17 +2009,17 @@
    "comments": 0
   },
   {
-   "id": "HN:https://github.com/google-antigravity/antigravity-cli/issues/2086",
+   "id": "HN:https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
    "source": "HN",
-   "title": "Google AI Ultra (€219.99/mo) weekly Gemini cap cut ~2.5x-3x after Dec 1 reset",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/2086",
-   "created": "2026-12-02T16:50:30+00:00",
+   "title": "Anthropic data centre partner looks to raise $5B in first post-IPO deal",
+   "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+   "created": "2026-12-04T10:10:50+00:00",
    "metric_name": "points",
    "metric": 1,
    "relevance": 1,
    "themes": [],
    "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50731736",
+   "discussion": "https://news.ycombinator.com/item?id=50758844",
    "comments": 0
   },
   {
@@ -2177,37 +2065,11 @@
    "comments": 0
   },
   {
-   "id": "HN:https://vektormemory.com/blog/v2-0-12-vektor-memory-now-does-more-than-agent-memory",
-   "source": "HN",
-   "title": "We stopped worrying OpenAI/Anthropic profits and built our own humble system",
-   "url": "https://vektormemory.com/blog/v2-0-12-vektor-memory-now-does-more-than-agent-memory",
-   "created": "2026-12-02T23:28:58+00:00",
-   "metric_name": "points",
-   "metric": 1,
-   "relevance": 1,
-   "themes": [],
-   "platform": true,
-   "discussion": "https://news.ycombinator.com/item?id=50738137",
-   "comments": 0
-  },
-  {
    "id": "GitHub 신규:https://github.com/23Step/23step-gemini-recorder",
    "source": "GitHub 신규",
    "title": "23Step/23step-gemini-recorder",
    "url": "https://github.com/23Step/23step-gemini-recorder",
    "created": "2026-11-30T00:49:31+00:00",
-   "metric_name": "stars",
-   "metric": 1,
-   "relevance": 1,
-   "themes": [],
-   "platform": true
-  },
-  {
-   "id": "GitHub 신규:https://github.com/ultimate168/antigravity-sms-unblocker",
-   "source": "GitHub 신규",
-   "title": "ultimate168/antigravity-sms-unblocker",
-   "url": "https://github.com/ultimate168/antigravity-sms-unblocker",
-   "created": "2026-11-26T12:29:53+00:00",
    "metric_name": "stars",
    "metric": 1,
    "relevance": 1,
@@ -2239,18 +2101,6 @@
    "platform": true
   },
   {
-   "id": "GitHub 신규:https://github.com/CSA-Intelligence/segue-gemini-extension",
-   "source": "GitHub 신규",
-   "title": "CSA-Intelligence/segue-gemini-extension",
-   "url": "https://github.com/CSA-Intelligence/segue-gemini-extension",
-   "created": "2026-11-26T12:16:02+00:00",
-   "metric_name": "stars",
-   "metric": 0,
-   "relevance": 1,
-   "themes": [],
-   "platform": true
-  },
-  {
    "id": "GitHub 신규:https://github.com/sandscale/gemini-cli-sandscale",
    "source": "GitHub 신규",
    "title": "sandscale/gemini-cli-sandscale",
@@ -2275,11 +2125,11 @@
    "platform": true
   },
   {
-   "id": "GeekNews:https://news.hada.io/topic?id=38310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "id": "GeekNews:https://news.hada.io/topic?id=38364&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "source": "GeekNews",
-   "title": "그만하라. 제발 그만하라: 몇 년 안에 질병을 정복한다는 약속",
-   "url": "https://news.hada.io/topic?id=38310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "created": "2026-12-03T23:36:17+09:00",
+   "title": "OpenAI, 약 26조원 규모 자금 조달에 난항: “거품에서 바람이 빠졌다”",
+   "url": "https://news.hada.io/topic?id=38364&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "created": "2026-12-04T18:38:16+09:00",
    "metric_name": "rss",
    "metric": 0,
    "relevance": 1,
@@ -2287,11 +2137,11 @@
    "platform": true
   },
   {
-   "id": "GeekNews:https://news.hada.io/topic?id=38308&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "id": "GeekNews:https://news.hada.io/topic?id=38362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "source": "GeekNews",
-   "title": "에이전트 하네스에도 eBPF가 필요하다",
-   "url": "https://news.hada.io/topic?id=38308&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "created": "2026-12-03T22:36:32+09:00",
+   "title": "Show GN: 고냐 스톱이냐 - 화투 짝을 맞추면 패가 일어나 도깨비를 막는 고스톱 디펜스 게임",
+   "url": "https://news.hada.io/topic?id=38362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "created": "2026-12-04T17:22:43+09:00",
    "metric_name": "rss",
    "metric": 0,
    "relevance": 1,
@@ -2299,11 +2149,11 @@
    "platform": true
   },
   {
-   "id": "GeekNews:https://news.hada.io/topic?id=38303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "id": "GeekNews:https://news.hada.io/topic?id=38361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "source": "GeekNews",
-   "title": "Show GN: session-hub - OpenCode·Codex·Claude Code 세션을 한곳에서 찾아 이어서 실행",
-   "url": "https://news.hada.io/topic?id=38303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "created": "2026-12-03T19:24:13+09:00",
+   "title": "Show GN: tokenfire - Claude Code·Codex 토큰 사용량을 GitHub 프로필용 픽셀 배지로 만드는 CLI",
+   "url": "https://news.hada.io/topic?id=38361&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "created": "2026-12-04T16:34:25+09:00",
    "metric_name": "rss",
    "metric": 0,
    "relevance": 1,
@@ -2311,11 +2161,11 @@
    "platform": true
   },
   {
-   "id": "GeekNews:https://news.hada.io/topic?id=38300&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "id": "GeekNews:https://news.hada.io/topic?id=38345&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "source": "GeekNews",
-   "title": "1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다",
-   "url": "https://news.hada.io/topic?id=38300&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "created": "2026-12-03T18:35:14+09:00",
+   "title": "한 남성이 자신의 1994년형 Jeep Cherokee를 ChatGPT에 연결함",
+   "url": "https://news.hada.io/topic?id=38345&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "created": "2026-12-04T11:31:44+09:00",
    "metric_name": "rss",
    "metric": 0,
    "relevance": 1,
@@ -2323,11 +2173,25 @@
    "platform": true
   },
   {
-   "id": "GeekNews:https://news.hada.io/topic?id=38297&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "양자내성암호 전환에 관한 공동 성명",
-   "url": "https://news.hada.io/topic?id=38297&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "created": "2026-12-03T15:31:21+09:00",
+   "id": "Google Workspace Updates:http://workspaceupdates.googleblog.com/feeds/668920414143362926/comments/default",
+   "source": "Google Workspace Updates",
+   "title": "Redesigned homepage agenda for Google Meet hardware devices",
+   "url": "http://workspaceupdates.googleblog.com/feeds/668920414143362926/comments/default",
+   "created": "2026-12-03T14:16:16.420000-08:00",
+   "metric_name": "rss",
+   "metric": 0,
+   "relevance": 1,
+   "themes": [
+    "workflow"
+   ],
+   "platform": false
+  },
+  {
+   "id": "Google Workspace Updates:http://workspaceupdates.googleblog.com/feeds/5370261548331523302/comments/default",
+   "source": "Google Workspace Updates",
+   "title": "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate",
+   "url": "http://workspaceupdates.googleblog.com/feeds/5370261548331523302/comments/default",
+   "created": "2026-12-03T12:05:07.917000-08:00",
    "metric_name": "rss",
    "metric": 0,
    "relevance": 1,
