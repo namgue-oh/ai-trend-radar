@@ -1,7 +1,33 @@
-🔎 AI 트렌드 레이더 2026-12-07 — 관심 1건
+📅 AI 트렌드 주간 상위 (7일 기록 기준)
+분석 보고는 08:00 Drive 'AI Weekly'와 이메일로 갑니다.
 
-• [HN] Claude now burns your own tokens preparing bug reports for Anthropic
-  points 189 · 댓글 44 · 공통: 토큰·비용 절감
-  https://twitter.com/game00dev/status/2129709935953076495
+• [GitHub 신규] bhesaniaaarish/glass-design-skills
+  stars 10 · 하루 +2.0 stars · ② 보고 덱·문서 작성, 공통: 토큰·비용 절감, 공통: 스킬·자동화
+  https://github.com/bhesaniaaarish/glass-design-skills
 
-조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
+• [GitHub 신규] INK-Q/paper-seminar-deck
+  stars 7 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/INK-Q/paper-seminar-deck
+
+• [GitHub 신규] YuanMouJun/yuanmou-ppt-skill
+  stars 6 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/YuanMouJun/yuanmou-ppt-skill
+
+• [GitHub 신규] suhan-dev/course-notes-skills
+  stars 3 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ④ 회의록·전사, 공통: 스킬·자동화
+  https://github.com/suhan-dev/course-notes-skills
+
+• [GitHub 신규] tabuhaddaf-prog/lecture-summary
+  stars 1 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/tabuhaddaf-prog/lecture-summary
+
+• [GitHub 신규] krishnanunnir/create-book
+  stars 1 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/krishnanunnir/create-book
+
+• [GitHub 신규] harjotsingh77/deckforge
+  stars 1 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/harjotsingh77/deckforge
+
+워치리스트 Stars 증가(7일): anthropics/skills +22534, microsoft/markitdown +8698, anthropics/claude-code +5663, EL4CTEO/fast-anything +4382, microsoft/playwright +3759
+조회 실패 누적: Reddit:ClaudeAI×7, Reddit:ClaudeCode×7, Reddit:Anthropic×7, Reddit:GeminiAI×7, Reddit:Bard×7, Reddit:notebooklm×7
