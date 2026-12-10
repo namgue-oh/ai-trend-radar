@@ -1,11 +1,11 @@
-🔎 AI 트렌드 레이더 2026-12-09 — 관심 2건
+🔎 AI 트렌드 레이더 2026-12-10 — 관심 2건
 
-• [GitHub 릴리스] anthropics/claude-code v2.1.340
-  stars 158567 · ④ 회의록·전사, 공통: 스킬·자동화
-  https://github.com/anthropics/claude-code/releases/tag/v2.1.340
+• [GitHub 릴리스] opendatalab/MinerU mineru-4.4.2-released
+  stars 85015 · ① PDF·표 추출 → Raw data
+  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.2-released
 
-• [GitHub 릴리스] opendatalab/MinerU mineru-4.4.0-released
-  stars 84910 · ① PDF·표 추출 → Raw data
-  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.0-released
+• [GitHub 릴리스] opendatalab/MinerU mineru-4.4.1-released
+  stars 85015 · ① PDF·표 추출 → Raw data
+  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.1-released
 
 조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
