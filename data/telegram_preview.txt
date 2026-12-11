@@ -1,11 +1,23 @@
-🔎 AI 트렌드 레이더 2026-12-10 — 관심 2건
+🔎 AI 트렌드 레이더 2026-12-11 — 관심 5건
 
-• [GitHub 릴리스] opendatalab/MinerU mineru-4.4.2-released
-  stars 85015 · ① PDF·표 추출 → Raw data
-  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.2-released
+• [GitHub 트렌딩] mksglu/context-mode
+  stars 오늘 469 · 공통: 토큰·비용 절감, 공통: 스킬·자동화
+  https://github.com/mksglu/context-mode
 
-• [GitHub 릴리스] opendatalab/MinerU mineru-4.4.1-released
-  stars 85015 · ① PDF·표 추출 → Raw data
-  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.1-released
+• [Google Workspace Updates] Preview HTML files natively in Google Drive
+  공식 · ② 보고 덱·문서 작성
+  http://workspaceupdates.googleblog.com/feeds/6760408045086768635/comments/default
+
+• [GitHub 릴리스] microsoft/playwright v1.66.0
+  stars 102320 · -
+  https://github.com/microsoft/playwright/releases/tag/v1.66.0
+
+• [GitHub 릴리스] opendatalab/MinerU mineru-4.4.4-released
+  stars 85074 · ① PDF·표 추출 → Raw data
+  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.4-released
+
+• [GitHub 릴리스] opendatalab/MinerU mineru-4.4.3-released
+  stars 85074 · ① PDF·표 추출 → Raw data
+  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.3-released
 
 조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
