@@ -1,7 +1,33 @@
-🔎 AI 트렌드 레이더 2026-12-13 — 관심 1건
+📅 AI 트렌드 주간 상위 (7일 기록 기준)
+분석 보고는 08:00 Drive 'AI Weekly'와 이메일로 갑니다.
 
-• [GitHub 릴리스] opendatalab/MinerU mineru-4.4.6-released
-  stars 85138 · ① PDF·표 추출 → Raw data
-  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.6-released
+• [GitHub 신규] bhesaniaaarish/glass-design-skills
+  stars 10 · 하루 +0.0 stars · ② 보고 덱·문서 작성, 공통: 토큰·비용 절감, 공통: 스킬·자동화
+  https://github.com/bhesaniaaarish/glass-design-skills
 
-조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
+• [GitHub 신규] glostars-net/rnd-report
+  stars 4 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/glostars-net/rnd-report
+
+• [GitHub 신규] sofiyandev56-spec/liquid-glass-design-skill
+  stars 1 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, 공통: 토큰·비용 절감, 공통: 스킬·자동화
+  https://github.com/sofiyandev56-spec/liquid-glass-design-skill
+
+• [GitHub 신규] nobrocoding/practice-paper-builder
+  stars 1 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/nobrocoding/practice-paper-builder
+
+• [GitHub 신규] harjotsingh77/deckforge
+  stars 1 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/harjotsingh77/deckforge
+
+• [GitHub 신규] ronaldomt/resumIA
+  stars 1 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/ronaldomt/resumIA
+
+• [GitHub 신규] neurolena1/podiumforge
+  stars 1 · 하루 +0.0 stars · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성, 공통: 스킬·자동화
+  https://github.com/neurolena1/podiumforge
+
+워치리스트 Stars 증가(7일): anthropics/skills +25241, microsoft/markitdown +10269, anthropics/claude-code +6535, microsoft/playwright +4264, nexu-io/opengame +3659
+조회 실패 누적: Reddit:ClaudeAI×7, Reddit:ClaudeCode×7, Reddit:Anthropic×7, Reddit:GeminiAI×7, Reddit:Bard×7, Reddit:notebooklm×7
