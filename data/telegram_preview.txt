@@ -1,11 +1,15 @@
-🔎 AI 트렌드 레이더 2026-12-24 — 관심 2건
+🔎 AI 트렌드 레이더 2026-12-25 — 관심 3건
 
-• [GitHub 릴리스] docling-project/docling v2.159.2
-  stars 72376 · ① PDF·표 추출 → Raw data, ② 보고 덱·문서 작성
-  https://github.com/docling-project/docling/releases/tag/v2.159.2
+• [HN] Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]
+  points 97 · 댓글 32 · ① PDF·표 추출 → Raw data
+  https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf
 
-• [HN] Anthropic removed criticism of the company from Claude's pretraining data [pdf]
-  points 74 · 댓글 19 · ① PDF·표 추출 → Raw data
-  https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149
+• [GitHub 릴리스] opendatalab/MinerU mineru-4.5.1-released
+  stars 85669 · ① PDF·표 추출 → Raw data
+  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.1-released
+
+• [GitHub 릴리스] opendatalab/MinerU mineru-4.5.0-released
+  stars 85669 · ① PDF·표 추출 → Raw data
+  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.0-released
 
 조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
