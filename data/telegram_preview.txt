@@ -1,15 +1,11 @@
-🔎 AI 트렌드 레이더 2026-12-25 — 관심 3건
+🔎 AI 트렌드 레이더 2026-12-26 — 관심 2건
 
-• [HN] Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]
-  points 97 · 댓글 32 · ① PDF·표 추출 → Raw data
-  https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf
+• [GitHub 릴리스] opendatalab/MinerU mineru-4.5.3-released
+  stars 85727 · ① PDF·표 추출 → Raw data
+  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.3-released
 
-• [GitHub 릴리스] opendatalab/MinerU mineru-4.5.1-released
-  stars 85669 · ① PDF·표 추출 → Raw data
-  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.1-released
-
-• [GitHub 릴리스] opendatalab/MinerU mineru-4.5.0-released
-  stars 85669 · ① PDF·표 추출 → Raw data
-  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.0-released
+• [GitHub 릴리스] opendatalab/MinerU mineru-4.5.2-released
+  stars 85727 · ① PDF·표 추출 → Raw data
+  https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.2-released
 
 조회 실패 6곳: Reddit:ClaudeAI, Reddit:ClaudeCode, Reddit:Anthropic, Reddit:GeminiAI, Reddit:Bard, Reddit:notebooklm
